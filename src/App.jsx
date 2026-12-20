@@ -4,7 +4,7 @@ import './App.css'
 
 const api = {
   async listProjects() {
-    const response = await fetch('/projects.json')
+    const response = await fetch(`${import.meta.env.BASE_URL}projects.json`)
     if (!response.ok) throw new Error('Unable to load projects')
     return response.json()
   },
@@ -141,7 +141,7 @@ export default function App() {
   }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="app">
         <Sidebar />
         <div className="main">
