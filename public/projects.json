@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Brand identity refresh", "client": "North & Co.", "budget": 125000, "status": "In progress", "due": "2026-12-24", "progress": 55 },
+  { "id": 2, "name": "Commerce website", "client": "Maya Studio", "budget": 240000, "status": "Review", "due": "2026-12-28", "progress": 85 },
+  { "id": 3, "name": "Campaign landing page", "client": "Greenline", "budget": 78000, "status": "Planning", "due": "2027-01-08", "progress": 15 },
+  { "id": 4, "name": "Product launch kit", "client": "Kite Labs", "budget": 160000, "status": "Completed", "due": "2026-12-12", "progress": 100 }
+]
